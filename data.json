@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 21:08 MSK",
+  "updated_at": "2026-11-30 21:01 MSK",
   "timezone": "Europe/Moscow",
   "disclaimer": "Демо-счёт. Не инвестиционная рекомендация.",
   "bots": [
@@ -18,7 +18,7 @@
       "open_positions": 0,
       "closed_pnl_usdt": 242.92,
       "open_pnl_usdt": 0.0,
-      "updated_at": "2026-11-29 21:08 MSK",
+      "updated_at": "2026-11-30 21:01 MSK",
       "series": [
         {
           "t": "2026-11-16",
@@ -87,6 +87,11 @@
         },
         {
           "t": "2026-11-29",
+          "balance_usdt": 25242.92,
+          "pnl_usdt": 242.92
+        },
+        {
+          "t": "2026-11-30",
           "balance_usdt": 25242.92,
           "pnl_usdt": 242.92
         }
@@ -99,16 +104,16 @@
       "status": "ok",
       "reason": null,
       "start_usdt": 25000.0,
-      "balance_usdt": 25174.44,
-      "pnl_usdt": 174.44,
+      "balance_usdt": 25174.53,
+      "pnl_usdt": 174.53,
       "pnl_pct": 0.7,
       "drawdown_usdt": 0.0,
       "drawdown_pct": 0.0,
       "closed_trades": 5,
       "open_positions": 1,
       "closed_pnl_usdt": 118.52,
-      "open_pnl_usdt": 55.92,
-      "updated_at": "2026-11-29 21:08 MSK",
+      "open_pnl_usdt": 56.01,
+      "updated_at": "2026-11-30 21:01 MSK",
       "series": [
         {
           "t": "2026-11-16",
@@ -177,8 +182,13 @@
         },
         {
           "t": "2026-11-29",
-          "balance_usdt": 25174.44,
-          "pnl_usdt": 174.44
+          "balance_usdt": 25118.52,
+          "pnl_usdt": 118.52
+        },
+        {
+          "t": "2026-11-30",
+          "balance_usdt": 25174.53,
+          "pnl_usdt": 174.53
         }
       ],
       "source": "Freqtrade API :8788 /api/v1/profit,/status,/daily"
@@ -198,7 +208,7 @@
       "open_positions": 0,
       "closed_pnl_usdt": 3.0,
       "open_pnl_usdt": 0.0,
-      "updated_at": "2026-11-29 21:08 MSK",
+      "updated_at": "2026-11-30 21:01 MSK",
       "series": [
         {
           "t": "2026-11-16",
@@ -269,6 +279,11 @@
           "t": "2026-11-29",
           "balance_usdt": 25003.0,
           "pnl_usdt": 3.0
+        },
+        {
+          "t": "2026-11-30",
+          "balance_usdt": 25003.0,
+          "pnl_usdt": 3.0
         }
       ],
       "source": "Freqtrade API :8789 /api/v1/profit,/status,/daily"
@@ -279,16 +294,16 @@
       "status": "ok",
       "reason": null,
       "start_usdt": 25000.0,
-      "balance_usdt": 21816.83,
-      "pnl_usdt": -3183.17,
-      "pnl_pct": -12.73,
+      "balance_usdt": 22114.99,
+      "pnl_usdt": -2885.01,
+      "pnl_pct": -11.54,
       "drawdown_usdt": 6860.19,
       "drawdown_pct": 24.69,
-      "closed_trades": 412,
+      "closed_trades": 432,
       "open_positions": 7,
-      "closed_pnl_usdt": -2389.19,
-      "open_pnl_usdt": -793.98,
-      "updated_at": "2026-11-29 20:31 MSK",
+      "closed_pnl_usdt": -2389.43,
+      "open_pnl_usdt": -495.58,
+      "updated_at": "2026-11-30 18:33 MSK",
       "series": [
         {
           "t": "2026-11-16",
@@ -357,8 +372,13 @@
         },
         {
           "t": "2026-11-29",
-          "balance_usdt": 21816.83,
-          "pnl_usdt": -3183.17
+          "balance_usdt": 21957.35,
+          "pnl_usdt": -3042.65
+        },
+        {
+          "t": "2026-11-30",
+          "balance_usdt": 22114.99,
+          "pnl_usdt": -2885.01
         }
       ],
       "source": "passivbot/watchdog.log (тот же расчёт, что у вечернего отчёта: closed PnL монет бота + uPnL)"
@@ -368,9 +388,9 @@
     "status": "ok",
     "bots_with_data": 4,
     "start_usdt": 100000.0,
-    "balance_usdt": 97237.19,
-    "pnl_usdt": -2762.81,
-    "pnl_pct": -2.76,
+    "balance_usdt": 97535.44,
+    "pnl_usdt": -2464.56,
+    "pnl_pct": -2.46,
     "drawdown_usdt": 6860.19,
     "drawdown_pct": 6.65,
     "note": "Сумма в USDT по роботам, по которым есть данные. Доля в процентах считается от суммы стартов, проценты отдельных сделок не складываются.",
@@ -442,8 +462,13 @@
       },
       {
         "t": "2026-11-29",
-        "balance_usdt": 97237.19,
-        "pnl_usdt": -2762.81
+        "balance_usdt": 97321.79,
+        "pnl_usdt": -2678.21
+      },
+      {
+        "t": "2026-11-30",
+        "balance_usdt": 97535.44,
+        "pnl_usdt": -2464.56
       }
     ]
   }
