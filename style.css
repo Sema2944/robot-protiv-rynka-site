@@ -551,3 +551,59 @@ table.params td strong { color: var(--text); }
   padding: 12px 22px;
   font-size: 1.05rem;
 }
+
+
+/* Тарифы подписки: блок #tarify на главной и на «Запусти сам». */
+.help-cta.has-tariffs {
+  text-align: left;
+}
+.help-cta.has-tariffs .help-lead,
+.help-cta.has-tariffs .cta-row {
+  text-align: center;
+  justify-content: center;
+}
+.help-cta .tariff-setup {
+  margin: 0 0 12px;
+  padding-left: 1.2rem;
+  color: var(--text);
+}
+.help-cta .tariff-setup li {
+  margin: 0 0 6px;
+}
+.tariff-cards {
+  margin: 16px 0 18px;
+}
+.tariff-cards .price {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0 0 10px !important;
+}
+.tariff-cards .card p + p {
+  margin-top: 10px;
+}
+.tariff-notes {
+  margin: 0 0 16px;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.tariff-notes li {
+  margin: 0 0 8px;
+}
+.help-cta.has-tariffs .badge {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 14px;
+  white-space: normal;
+}
+.help-cta .executor {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+@media (max-width: 800px) {
+  .tariff-cards { grid-template-columns: 1fr; }
+}
