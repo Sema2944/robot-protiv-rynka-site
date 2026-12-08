@@ -6,22 +6,29 @@
     passivbot: "#4fd2ff",
   };
 
-  const moneyFmt = new Intl.NumberFormat("ru-RU", {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  });
   const pctFmt = new Intl.NumberFormat("ru-RU", {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
     signDisplay: "exceptZero",
   });
 
-  function money(v) {
-    return v == null ? "нет данных" : moneyFmt.format(v) + " USDT";
-  }
   function pct(v) {
     return v == null ? "нет данных" : pctFmt.format(v) + " %";
   }
+  const axisFmt = new Intl.NumberFormat("ru-RU", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+    signDisplay: "exceptZero",
+  });
+  // Просадка без знака «+»: это величина падения от максимума.
+  function pctPlain(v) {
+    return v == null ? "нет данных" : plainFmt.format(v) + " %";
+  }
+  const plainFmt = new Intl.NumberFormat("ru-RU", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+
   function cls(v) {
     if (v == null) return "muted";
     if (v > 0) return "pos";
@@ -35,20 +42,15 @@
   function row(b, isTotal) {
     const ok = b.status === "ok";
     const name = isTotal ? "Все роботы" : b.name;
-    const dd = !ok || b.drawdown_usdt == null
-      ? "нет данных"
-      : money(b.drawdown_usdt) + (b.drawdown_pct != null ? " (" + moneyFmt.format(b.drawdown_pct) + " %)" : "");
     const cells = ok
       ? [
           name,
-          money(b.balance_usdt),
-          '<span class="' + cls(b.pnl_usdt) + '">' + money(b.pnl_usdt) + "</span>",
           '<span class="' + cls(b.pnl_pct) + '">' + pct(b.pnl_pct) + "</span>",
-          dd,
+          pctPlain(b.drawdown_pct),
           isTotal ? "—" : text(b.closed_trades),
           isTotal ? "—" : text(b.open_positions),
         ]
-      : [name, "нет данных", "нет данных", "нет данных", "нет данных", "нет данных", "нет данных"];
+      : [name, "нет данных", "нет данных", "нет данных", "нет данных"];
     const tag = isTotal ? "th" : "td";
     return "<tr>" + cells.map(function (c) { return "<" + tag + ">" + c + "</" + tag + ">"; }).join("") + "</tr>";
   }
@@ -60,10 +62,8 @@
       return '<article class="card stat-card"><h3>' + name + "</h3><p>нет данных</p></article>";
     }
     const rows = [
-      ["Баланс", money(b.balance_usdt), ""],
-      ["Результат", money(b.pnl_usdt), cls(b.pnl_usdt)],
-      ["Доля", pct(b.pnl_pct), cls(b.pnl_pct)],
-      ["Просадка", b.drawdown_usdt == null ? "нет данных" : money(b.drawdown_usdt) + (b.drawdown_pct != null ? " (" + moneyFmt.format(b.drawdown_pct) + " %)" : ""), ""],
+      ["Результат", pct(b.pnl_pct), cls(b.pnl_pct)],
+      ["Просадка", pctPlain(b.drawdown_pct), ""],
     ];
     if (!isTotal) {
       rows.push(["Закрытых сделок", text(b.closed_trades), ""]);
@@ -98,15 +98,13 @@
       el.className = "value " + (className || "");
     };
     if (t.status !== "ok") {
-      set("kpi-pnl", "нет данных", "muted");
       set("kpi-pct", "нет данных", "muted");
       set("kpi-dd", "нет данных", "muted");
       set("kpi-count", "0 из 4", "muted");
       return;
     }
-    set("kpi-pnl", money(t.pnl_usdt), cls(t.pnl_usdt));
     set("kpi-pct", pct(t.pnl_pct), cls(t.pnl_pct));
-    set("kpi-dd", t.drawdown_usdt == null ? "нет данных" : money(t.drawdown_usdt), t.drawdown_usdt > 0 ? "neg" : "flat");
+    set("kpi-dd", pctPlain(t.drawdown_pct), t.drawdown_pct > 0 ? "neg" : "flat");
     set("kpi-count", t.bots_with_data + " из 4", "flat");
   }
 
@@ -130,18 +128,24 @@
     }
 
     const days = Array.from(new Set(bots.flatMap((b) => b.series.map((p) => p.t)))).sort();
-    const values = bots.flatMap((b) => b.series.map((p) => p.balance_usdt));
+    const values = bots.flatMap((b) => b.series.map((p) => p.pnl_pct)).filter((v) => v != null);
     let min = Math.min.apply(null, values);
     let max = Math.max.apply(null, values);
+    if (!values.length) {
+      ctx.fillStyle = "#a8a2b8";
+      ctx.font = "16px sans-serif";
+      ctx.fillText("нет данных", 24, 40);
+      return;
+    }
     if (min === max) {
-      min -= 50;
-      max += 50;
+      min -= 1;
+      max += 1;
     }
     const pad = (max - min) * 0.12;
     min -= pad;
     max += pad;
 
-    const left = 64;
+    const left = 72;
     const right = cssW - 16;
     const top = 16;
     const bottom = cssH - 36;
@@ -159,7 +163,7 @@
       ctx.moveTo(left, y);
       ctx.lineTo(right, y);
       ctx.stroke();
-      ctx.fillText(moneyFmt.format(v), 4, y + 4);
+      ctx.fillText(axisFmt.format(v) + " %", 4, y + 4);
     }
     days.forEach((d, i) => {
       const label = d.slice(8, 10) + "." + d.slice(5, 7);
@@ -167,7 +171,7 @@
     });
 
     bots.forEach((b) => {
-      const map = Object.fromEntries(b.series.map((p) => [p.t, p.balance_usdt]));
+      const map = Object.fromEntries(b.series.map((p) => [p.t, p.pnl_pct]));
       ctx.beginPath();
       let started = false;
       days.forEach((d, i) => {
@@ -194,13 +198,13 @@
 
   function fail(msg) {
     document.getElementById("updated-at").textContent = msg;
-    ["kpi-pnl", "kpi-pct", "kpi-dd", "kpi-count"].forEach((id) => {
+    ["kpi-pct", "kpi-dd", "kpi-count"].forEach((id) => {
       const el = document.getElementById(id);
       el.textContent = "нет данных";
       el.className = "value muted";
     });
     document.getElementById("stats-body").innerHTML =
-      '<tr><td colspan="7">нет данных</td></tr>';
+      '<tr><td colspan="5">нет данных</td></tr>';
     document.getElementById("stats-foot").innerHTML = "";
     const canvas = document.getElementById("balance-chart");
     const ctx = canvas.getContext("2d");

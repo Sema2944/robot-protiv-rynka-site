@@ -53,7 +53,7 @@
 
       <section class="section" id="robots">
         <h2>Роботы</h2>
-        <p class="section-lead">Сейчас в журнале четыре робота. Все работают на демо, у каждого свой пай 25 000 USDT. Мы не рекламируем один подход — сравниваем их на дистанции.</p>
+        <p class="section-lead">Сейчас в журнале четыре робота. Все работают на демо, стартовый пай у всех одинаковый. Мы не рекламируем один подход — сравниваем их на дистанции.</p>
         <div class="cards">
           <article class="card">
             <span class="tag">демо</span><span class="tag">плечо ×3</span><span class="tag">40 монет</span>
@@ -80,12 +80,11 @@
 
       <section class="section" id="results">
         <h2>Итоги</h2>
-        <p class="section-lead">Живые цифры с демо-роботов. Если источник не ответил, пишем «нет данных» и ничего не додумываем. Проценты отдельных сделок в сумму не складываем: доля считается от стартового пая в USDT.</p>
+        <p class="section-lead">Живые цифры с демо-роботов. Если источник не ответил, пишем «нет данных» и ничего не додумываем. Все итоги — в процентах от стартового пая. Проценты отдельных сделок в сумму не складываем.</p>
         <p class="badge">Демо-счёт. Не инвестиционная рекомендация.</p>
         <p class="update-time" id="updated-at">Загружаем цифры…</p>
         <div class="kpi">
-          <div class="kpi-item"><span class="label">Общий результат</span><span class="value" id="kpi-pnl">…</span></div>
-          <div class="kpi-item"><span class="label">От суммы стартов</span><span class="value" id="kpi-pct">…</span></div>
+          <div class="kpi-item"><span class="label">Общий результат, %</span><span class="value" id="kpi-pct">…</span></div>
           <div class="kpi-item"><span class="label">Общая просадка</span><span class="value" id="kpi-dd">…</span></div>
           <div class="kpi-item"><span class="label">Роботов с данными</span><span class="value" id="kpi-count">…</span></div>
         </div>
@@ -94,30 +93,28 @@
             <thead>
               <tr>
                 <th>Робот</th>
-                <th>Баланс</th>
-                <th>Результат</th>
-                <th>Доля</th>
-                <th>Просадка</th>
+                <th>Результат, %</th>
+                <th>Просадка, %</th>
                 <th>Закрытых сделок</th>
                 <th>Открытых позиций</th>
               </tr>
             </thead>
             <tbody id="stats-body">
-              <tr><td colspan="7">Загружаем цифры…</td></tr>
+              <tr><td colspan="5">Загружаем цифры…</td></tr>
             </tbody>
             <tfoot id="stats-foot"></tfoot>
           </table>
         </div>
         <div class="stats-cards" id="stats-cards"></div>
         <div class="chart-box">
-          <h3>Баланс каждого робота, USDT</h3>
+          <h3>Результат каждого робота, % от старта</h3>
           <div class="legend">
             <span><i class="swatch" style="background:#3dff9a"></i>NFI x3</span>
             <span><i class="swatch" style="background:#b57aff"></i>NFI x3b</span>
             <span><i class="swatch" style="background:#ff8a3d"></i>NFI x1</span>
             <span><i class="swatch" style="background:#4fd2ff"></i>Passivbot</span>
           </div>
-          <canvas id="balance-chart" width="800" height="280" role="img" aria-label="График баланса четырёх демо-роботов"></canvas>
+          <canvas id="balance-chart" width="800" height="280" role="img" aria-label="График результата четырёх демо-роботов в процентах"></canvas>
         </div>
       </section>
 
@@ -227,8 +224,8 @@
         <h2>Как читать цифры</h2>
         <ul class="read-list">
           <li>Это демо-журнал за несколько дней, а не витрина доходности. Короткий отрезок ничего не доказывает.</li>
-          <li>У каждого робота старт 25 000 USDT. Баланс = старт + результат в USDT, с учётом открытых позиций.</li>
-          <li>Доля в процентах считается только как результат в USDT, делённый на старт. Проценты отдельных сделок мы в сумму не складываем.</li>
+          <li>У каждого робота одинаковый стартовый пай. Результат показываем в процентах от старта, с учётом открытых позиций.</li>
+          <li>Результат в процентах считается от стартового пая. Проценты отдельных сделок мы в сумму не складываем.</li>
           <li>Просадка считается от максимума кривой баланса, а не «на глаз». Общая просадка считается по сумме роботов, по которым есть данные.</li>
           <li>NFI x1 — бумажная торговля: цифры виртуальные. NFI x3b и NFI x1 могут показывать ноль, если ещё не было сделок: это тоже данные, а не ошибка.</li>
           <li>Если робот или журнал недоступны, в таблице будет «нет данных». Мы не подставляем старые или выдуманные числа.</li>
