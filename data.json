@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 18:25 MSK",
+  "updated_at": "2026-12-08 21:12 MSK",
   "timezone": "Europe/Moscow",
   "disclaimer": "Демо-счёт. Не инвестиционная рекомендация.",
   "units": "percent",
@@ -13,7 +13,7 @@
       "drawdown_pct": 0.0,
       "closed_trades": 3,
       "open_positions": 0,
-      "updated_at": "2026-12-08 18:25 MSK",
+      "updated_at": "2026-12-08 21:12 MSK",
       "source": "Freqtrade API :8787 /api/v1/profit,/status,/daily",
       "series": [
         {
@@ -119,7 +119,7 @@
       "drawdown_pct": 0.0,
       "closed_trades": 12,
       "open_positions": 1,
-      "updated_at": "2026-12-08 18:25 MSK",
+      "updated_at": "2026-12-08 21:12 MSK",
       "source": "Freqtrade API :8788 /api/v1/profit,/status,/daily",
       "series": [
         {
@@ -225,7 +225,7 @@
       "drawdown_pct": 0.0,
       "closed_trades": 3,
       "open_positions": 0,
-      "updated_at": "2026-12-08 18:25 MSK",
+      "updated_at": "2026-12-08 21:12 MSK",
       "source": "Freqtrade API :8789 /api/v1/profit,/status,/daily",
       "series": [
         {
@@ -327,11 +327,11 @@
       "name": "Passivbot",
       "status": "ok",
       "reason": null,
-      "pnl_pct": -12.53,
+      "pnl_pct": -12.27,
       "drawdown_pct": 24.69,
-      "closed_trades": 555,
-      "open_positions": 8,
-      "updated_at": "2026-12-08 18:19 MSK",
+      "closed_trades": 559,
+      "open_positions": 5,
+      "updated_at": "2026-12-08 21:02 MSK",
       "source": "passivbot/watchdog.log (тот же расчёт, что у вечернего отчёта: closed PnL монет бота + uPnL)",
       "series": [
         {
@@ -424,7 +424,7 @@
         },
         {
           "t": "2026-12-08",
-          "pnl_pct": -12.53
+          "pnl_pct": -12.27
         }
       ]
     }
@@ -432,7 +432,7 @@
   "totals": {
     "status": "ok",
     "bots_with_data": 4,
-    "pnl_pct": -0.21,
+    "pnl_pct": -0.14,
     "drawdown_pct": 6.65,
     "note": "Итог в процентах от суммы стартов роботов, по которым есть данные. Проценты отдельных сделок не складываются.",
     "series": [
@@ -526,7 +526,7 @@
       },
       {
         "t": "2026-12-08",
-        "pnl_pct": -0.21
+        "pnl_pct": -0.14
       }
     ]
   }
