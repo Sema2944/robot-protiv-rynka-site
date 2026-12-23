@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 21:15 MSK",
+  "updated_at": "2026-12-23 21:06 MSK",
   "timezone": "Europe/Moscow",
   "disclaimer": "Демо-счёт. Не инвестиционная рекомендация.",
   "units": "percent",
@@ -9,19 +9,15 @@
       "name": "NFI x3",
       "status": "ok",
       "reason": null,
-      "pnl_pct": 0.74,
-      "drawdown_pct": 0.21,
-      "closed_trades": 5,
+      "pnl_pct": 0.83,
+      "drawdown_pct": 0.12,
+      "closed_trades": 6,
       "open_positions": 1,
-      "updated_at": "2026-12-22 21:15 MSK",
+      "updated_at": "2026-12-23 21:06 MSK",
       "source": "Freqtrade API :8787 /api/v1/profit,/status,/daily",
       "series": [
         {
           "t": "2026-11-16",
-          "pnl_pct": 0.0
-        },
-        {
-          "t": "2026-11-23",
           "pnl_pct": 0.0
         },
         {
@@ -138,7 +134,11 @@
         },
         {
           "t": "2026-12-22",
-          "pnl_pct": 0.74
+          "pnl_pct": 0.95
+        },
+        {
+          "t": "2026-12-23",
+          "pnl_pct": 0.83
         }
       ]
     },
@@ -147,11 +147,11 @@
       "name": "NFI x3b",
       "status": "ok",
       "reason": null,
-      "pnl_pct": 10.92,
+      "pnl_pct": 10.9,
       "drawdown_pct": 0.0,
-      "closed_trades": 15,
-      "open_positions": 2,
-      "updated_at": "2026-12-22 21:15 MSK",
+      "closed_trades": 16,
+      "open_positions": 1,
+      "updated_at": "2026-12-23 21:06 MSK",
       "source": "Freqtrade API :8788 /api/v1/profit,/status,/daily",
       "series": [
         {
@@ -159,124 +159,124 @@
           "pnl_pct": 0.0
         },
         {
-          "t": "2026-11-23",
-          "pnl_pct": 0.01
-        },
-        {
           "t": "2026-11-24",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-25",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-26",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-27",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-28",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-29",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-11-30",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-12-01",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-12-02",
-          "pnl_pct": 0.01
+          "pnl_pct": 0.0
         },
         {
           "t": "2026-12-03",
-          "pnl_pct": 2.06
+          "pnl_pct": 2.05
         },
         {
           "t": "2026-12-04",
-          "pnl_pct": 2.06
+          "pnl_pct": 2.05
         },
         {
           "t": "2026-12-05",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-06",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-07",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-08",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-09",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-10",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-11",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-12",
-          "pnl_pct": 9.44
+          "pnl_pct": 9.42
         },
         {
           "t": "2026-12-13",
-          "pnl_pct": 9.45
+          "pnl_pct": 9.43
         },
         {
           "t": "2026-12-14",
-          "pnl_pct": 9.45
+          "pnl_pct": 9.43
         },
         {
           "t": "2026-12-15",
-          "pnl_pct": 9.45
+          "pnl_pct": 9.43
         },
         {
           "t": "2026-12-16",
-          "pnl_pct": 9.55
+          "pnl_pct": 9.53
         },
         {
           "t": "2026-12-17",
-          "pnl_pct": 9.55
+          "pnl_pct": 9.53
         },
         {
           "t": "2026-12-18",
-          "pnl_pct": 9.83
+          "pnl_pct": 9.82
         },
         {
           "t": "2026-12-19",
-          "pnl_pct": 9.83
+          "pnl_pct": 9.82
         },
         {
           "t": "2026-12-20",
-          "pnl_pct": 9.83
+          "pnl_pct": 9.82
         },
         {
           "t": "2026-12-21",
-          "pnl_pct": 9.83
+          "pnl_pct": 9.82
         },
         {
           "t": "2026-12-22",
-          "pnl_pct": 10.92
+          "pnl_pct": 9.82
+        },
+        {
+          "t": "2026-12-23",
+          "pnl_pct": 10.9
         }
       ]
     },
@@ -285,19 +285,15 @@
       "name": "NFI x1",
       "status": "ok",
       "reason": null,
-      "pnl_pct": 0.43,
+      "pnl_pct": 0.5,
       "drawdown_pct": 0.0,
-      "closed_trades": 6,
+      "closed_trades": 7,
       "open_positions": 0,
-      "updated_at": "2026-12-22 21:15 MSK",
+      "updated_at": "2026-12-23 21:06 MSK",
       "source": "Freqtrade API :8789 /api/v1/profit,/status,/daily",
       "series": [
         {
           "t": "2026-11-16",
-          "pnl_pct": 0.0
-        },
-        {
-          "t": "2026-11-23",
           "pnl_pct": 0.0
         },
         {
@@ -414,7 +410,11 @@
         },
         {
           "t": "2026-12-22",
-          "pnl_pct": 0.43
+          "pnl_pct": 0.42
+        },
+        {
+          "t": "2026-12-23",
+          "pnl_pct": 0.5
         }
       ]
     },
@@ -423,11 +423,11 @@
       "name": "Passivbot",
       "status": "ok",
       "reason": null,
-      "pnl_pct": -10.19,
+      "pnl_pct": -9.44,
       "drawdown_pct": 24.69,
       "closed_trades": 580,
       "open_positions": 6,
-      "updated_at": "2026-12-22 21:11 MSK",
+      "updated_at": "2026-12-23 21:03 MSK",
       "source": "passivbot/watchdog.log (тот же расчёт, что у вечернего отчёта: closed PnL монет бота + uPnL)",
       "series": [
         {
@@ -576,7 +576,11 @@
         },
         {
           "t": "2026-12-22",
-          "pnl_pct": -10.19
+          "pnl_pct": -9.8
+        },
+        {
+          "t": "2026-12-23",
+          "pnl_pct": -9.44
         }
       ]
     }
@@ -584,7 +588,7 @@
   "totals": {
     "status": "ok",
     "bots_with_data": 4,
-    "pnl_pct": 0.47,
+    "pnl_pct": 0.69,
     "drawdown_pct": 6.67,
     "note": "Итог в процентах от суммы стартов роботов, по которым есть данные. Проценты отдельных сделок не складываются.",
     "series": [
@@ -630,7 +634,7 @@
       },
       {
         "t": "2026-11-26",
-        "pnl_pct": 0.78
+        "pnl_pct": 0.77
       },
       {
         "t": "2026-11-27",
@@ -650,7 +654,7 @@
       },
       {
         "t": "2026-12-01",
-        "pnl_pct": -2.96
+        "pnl_pct": -2.97
       },
       {
         "t": "2026-12-02",
@@ -666,7 +670,7 @@
       },
       {
         "t": "2026-12-05",
-        "pnl_pct": -0.51
+        "pnl_pct": -0.52
       },
       {
         "t": "2026-12-06",
@@ -674,23 +678,23 @@
       },
       {
         "t": "2026-12-07",
-        "pnl_pct": -0.59
+        "pnl_pct": -0.6
       },
       {
         "t": "2026-12-08",
-        "pnl_pct": -0.63
+        "pnl_pct": -0.64
       },
       {
         "t": "2026-12-09",
-        "pnl_pct": -0.48
+        "pnl_pct": -0.49
       },
       {
         "t": "2026-12-10",
-        "pnl_pct": -0.36
+        "pnl_pct": -0.37
       },
       {
         "t": "2026-12-11",
-        "pnl_pct": -0.46
+        "pnl_pct": -0.47
       },
       {
         "t": "2026-12-12",
@@ -698,7 +702,7 @@
       },
       {
         "t": "2026-12-13",
-        "pnl_pct": -0.13
+        "pnl_pct": -0.14
       },
       {
         "t": "2026-12-14",
@@ -710,19 +714,19 @@
       },
       {
         "t": "2026-12-16",
-        "pnl_pct": 0.06
+        "pnl_pct": 0.05
       },
       {
         "t": "2026-12-17",
-        "pnl_pct": 0.57
+        "pnl_pct": 0.56
       },
       {
         "t": "2026-12-18",
-        "pnl_pct": 0.65
+        "pnl_pct": 0.64
       },
       {
         "t": "2026-12-19",
-        "pnl_pct": 0.77
+        "pnl_pct": 0.76
       },
       {
         "t": "2026-12-20",
@@ -730,11 +734,15 @@
       },
       {
         "t": "2026-12-21",
-        "pnl_pct": 0.54
+        "pnl_pct": 0.53
       },
       {
         "t": "2026-12-22",
-        "pnl_pct": 0.47
+        "pnl_pct": 0.35
+      },
+      {
+        "t": "2026-12-23",
+        "pnl_pct": 0.69
       }
     ]
   }
