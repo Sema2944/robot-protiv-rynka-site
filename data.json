@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 21:15 MSK",
+  "updated_at": "2026-12-31 21:28 MSK",
   "timezone": "Europe/Moscow",
   "disclaimer": "Демо-счёт. Не инвестиционная рекомендация.",
   "units": "percent",
@@ -9,19 +9,15 @@
       "name": "NFI x3",
       "status": "ok",
       "reason": null,
-      "pnl_pct": -0.95,
-      "drawdown_pct": 2.08,
+      "pnl_pct": -1.53,
+      "drawdown_pct": 2.65,
       "closed_trades": 6,
       "open_positions": 1,
-      "updated_at": "2026-12-30 21:15 MSK",
+      "updated_at": "2026-12-31 21:28 MSK",
       "source": "Freqtrade API :8787 /api/v1/profit,/status,/daily",
       "series": [
         {
           "t": "2026-11-16",
-          "pnl_pct": 0.0
-        },
-        {
-          "t": "2026-12-01",
           "pnl_pct": 0.0
         },
         {
@@ -138,7 +134,11 @@
         },
         {
           "t": "2026-12-30",
-          "pnl_pct": -0.95
+          "pnl_pct": 1.15
+        },
+        {
+          "t": "2026-12-31",
+          "pnl_pct": -1.53
         }
       ]
     },
@@ -147,19 +147,15 @@
       "name": "NFI x3b",
       "status": "ok",
       "reason": null,
-      "pnl_pct": 10.96,
+      "pnl_pct": 11.08,
       "drawdown_pct": 0.0,
       "closed_trades": 17,
       "open_positions": 1,
-      "updated_at": "2026-12-30 21:15 MSK",
+      "updated_at": "2026-12-31 21:28 MSK",
       "source": "Freqtrade API :8788 /api/v1/profit,/status,/daily",
       "series": [
         {
           "t": "2026-11-16",
-          "pnl_pct": 0.0
-        },
-        {
-          "t": "2026-12-01",
           "pnl_pct": 0.0
         },
         {
@@ -276,7 +272,11 @@
         },
         {
           "t": "2026-12-30",
-          "pnl_pct": 10.96
+          "pnl_pct": 9.89
+        },
+        {
+          "t": "2026-12-31",
+          "pnl_pct": 11.08
         }
       ]
     },
@@ -289,15 +289,11 @@
       "drawdown_pct": 0.0,
       "closed_trades": 7,
       "open_positions": 0,
-      "updated_at": "2026-12-30 21:15 MSK",
+      "updated_at": "2026-12-31 21:28 MSK",
       "source": "Freqtrade API :8789 /api/v1/profit,/status,/daily",
       "series": [
         {
           "t": "2026-11-16",
-          "pnl_pct": 0.0
-        },
-        {
-          "t": "2026-12-01",
           "pnl_pct": 0.0
         },
         {
@@ -414,6 +410,10 @@
         },
         {
           "t": "2026-12-30",
+          "pnl_pct": 0.48
+        },
+        {
+          "t": "2026-12-31",
           "pnl_pct": 0.5
         }
       ]
@@ -423,11 +423,11 @@
       "name": "Passivbot",
       "status": "ok",
       "reason": null,
-      "pnl_pct": -9.68,
+      "pnl_pct": -9.39,
       "drawdown_pct": 24.69,
       "closed_trades": 581,
       "open_positions": 5,
-      "updated_at": "2026-12-30 21:14 MSK",
+      "updated_at": "2026-12-31 21:23 MSK",
       "source": "passivbot/watchdog.log (тот же расчёт, что у вечернего отчёта: closed PnL монет бота + uPnL)",
       "series": [
         {
@@ -608,7 +608,11 @@
         },
         {
           "t": "2026-12-30",
-          "pnl_pct": -9.68
+          "pnl_pct": -9.17
+        },
+        {
+          "t": "2026-12-31",
+          "pnl_pct": -9.39
         }
       ]
     }
@@ -616,7 +620,7 @@
   "totals": {
     "status": "ok",
     "bots_with_data": 4,
-    "pnl_pct": 0.21,
+    "pnl_pct": 0.16,
     "drawdown_pct": 6.67,
     "note": "Итог в процентах от суммы стартов роботов, по которым есть данные. Проценты отдельных сделок не складываются.",
     "series": [
@@ -798,7 +802,11 @@
       },
       {
         "t": "2026-12-30",
-        "pnl_pct": 0.21
+        "pnl_pct": 0.59
+      },
+      {
+        "t": "2026-12-31",
+        "pnl_pct": 0.16
       }
     ]
   }
